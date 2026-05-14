@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKP DELIGHT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+  <header class="navbar">
+  <div class="logo">MKP DELIGHT</div>
+      <nav>
+       <ul class="nav link">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Menu.html">Menu</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  </header>
+
+<div class="container">
+    <div class="header">
+        <h1>Contact Us</h1>
+        <p>Reserve your table and enjoy a fine dining experience</p>
+    </div>
+    <div class="info-row">
+        <div class="info-box">
+            <h3>📍 Address</h3>
+            <p>123 Food Street<br>City Center</p>
+        </div>
+
+        <div class="info-box">
+            <h3>📞 Phone</h3>
+            <p>+1 234 567 890</p>
+        </div>
+
+        <div class="info-box">
+            <h3>📧 Email</h3>
+            <p>mkpdelight@restaurant.com</p>
+        </div>
+
+        <div class="info-box">
+            <h3>⏰ Hours</h3>
+            <p>Mon - Sun<br>10 AM - 11 PM</p>
+        </div>
+    </div>
+    <div class="form-section">
+        <h2>Book a Table</h2>
+
+        <form id="bookingForm">
+            <div class="form-row">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="form-row">
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-row">
+                <input type="time" id="time" required>
+                <select id="guests" required>
+                    <option value="">Guests</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5+</option>
+                </select>
+            </div>
+
+            <textarea placeholder="Special Requests (Optional)"></textarea>
+
+            <button type="submit">Reserve Now</button>
+        </form>
+    </div>
+
+</div>
+
+<script>
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value;
+
+        alert(
+            "🍽️ Reservation Confirmed!\n\n" +
+            "Thank you " + name + "!\n" +
+            "Your table is booked on " + date + " at " + time + ".\n\n" +
+            "We can’t wait to serve you!"
+        );
+
+        this.reset();
+    });
+</script>
+<footer>
+  <div class="footer-container">
+    <div class="footer-column">
+      <h2>MKP DELIGHT</h2>
+      <address>
+        MKP Delight Restaurant <br>
+        123 Food Street, City Center <br>
+        Bangalore, India - 560045 <br>
+        Phone: +91 98765 43210
+      </address>
+    </div>
+
+    <div class="footer-column">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h2>Opening Hours</h2>
+      <p>Mon - Fri: 11:00 AM - 11:00 PM</p>
+      <p>Sat - Sun: 11:00 AM - 12:00 PM</p>
+    </div>
+
+    <div class="footer-column">
+      <h2>Follow Us</h2>
+      <div class="social-icons">
+        <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p><center>© 2025 MKP Delight | All Rights Reserved </center></p>
+  </div>
+</footer>
+</body>
+</html>
